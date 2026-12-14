@@ -1,6 +1,6 @@
 ---
 
-id: webora-post-04
+id: webora-post-15
 slug: why-every-small-business-needs-a-website
 title: "Why Every Small Business Needs a Professional Website in 2026"
 metaTitle: "Why Every Small Business Needs a Professional Website in 2026 | WEBORA"
@@ -15,7 +15,7 @@ publishDate: "2026-12-14"
 publishTime: "09:00"
 updatedDate: "2026-12-14"
 readingTime: "7 min read"
-status: "published"
+status: "scheduled"
 featured: false
 
 Running a small business takes time, effort, and patience. Whether you own a retail shop, beauty parlour, restaurant, coaching institute, gym, clinic, or provide services in your local area, you probably spend most of your day looking after customers and managing daily operations.
