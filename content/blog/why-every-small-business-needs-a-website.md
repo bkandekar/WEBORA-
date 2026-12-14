@@ -3,11 +3,11 @@
 id: webora-post-15
 slug: why-every-small-business-needs-a-website
 title: "Why Every Small Business Needs a Professional Website in 2026"
-metaTitle: "Why Every Small Business Needs a Professional Website in 2026 | WEBORA"
-metaDescription: "Discover why a professional website matters for small businesses in 2026. Learn how it builds trust, showcases services, improves online visibility, and generates enquiries."
-excerpt: "Your customers are searching online before choosing a business. Discover how a professional website helps small businesses build trust and connect with potential customers."
+metaTitle: "Why Small Businesses Need a Website in 2026 | WEBORA"
+metaDescription: "Discover why a professional website helps small businesses build trust, rank locally on Google, and get daily enquiries."
+excerpt: "Your customers are searching online before choosing a business. Discover how a professional website builds trust and brings daily enquiries."
 category: "Website Design"
-tags: ["Small Business Website", "Website Design", "Business Growth", "Local SEO", "Digital Marketing"]
+tags: ["Small Business Website", "Website Design", "Business Growth"]
 author: "WEBORA Editorial Team"
 featuredImage: "images/blog/why-every-small-business-needs-a-website.webp"
 imageAlt: "Professional small business website displayed on a laptop and smartphone"
