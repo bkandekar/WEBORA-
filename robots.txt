@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /content/
+Disallow: /templates/
+Disallow: /scripts/
+
+# Update with your live domain or GitHub Pages URL before launch
+Sitemap: sitemap.xml

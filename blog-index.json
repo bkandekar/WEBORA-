@@ -1,0 +1,102 @@
+[
+  {
+    "id": "webora-post-05",
+    "slug": "why-whatsapp-first-lead-capture-wins-in-india",
+    "title": "Why WhatsApp-First Lead Capture Wins More Indian Customers",
+    "excerpt": "In India, buyers prefer chatting over waiting for slow email replies. Discover how structured WhatsApp flows turn casual visitors into active leads.",
+    "category": "Business Growth",
+    "categorySlug": "business-growth",
+    "tags": [
+      "Business Growth",
+      "WhatsApp",
+      "Conversion"
+    ],
+    "author": "WEBORA Editorial Team",
+    "featuredImage": "images/blog/why-whatsapp-first-lead-capture-wins-in-india.svg",
+    "imageAlt": "Business website showing quick WhatsApp enquiry flow on mobile",
+    "publishDate": "2026-12-14",
+    "publishTime": "09:00",
+    "readingTime": "5 min read",
+    "featured": false
+  },
+  {
+    "id": "webora-post-04",
+    "slug": "direct-d2c-store-vs-marketplaces-india",
+    "title": "Own Online Store vs Marketplaces: What Indian Brands Should Know",
+    "excerpt": "Marketplaces bring initial visibility, but heavy commissions eat profits. Learn when and how to build your own direct UPI-first online store.",
+    "category": "E-commerce Tips",
+    "categorySlug": "ecommerce-tips",
+    "tags": [
+      "E-commerce Tips",
+      "D2C India",
+      "UPI Checkout"
+    ],
+    "author": "WEBORA Editorial Team",
+    "featuredImage": "images/blog/direct-d2c-store-vs-marketplaces-india.svg",
+    "imageAlt": "Mobile phone showing clean online store checkout with UPI payment options",
+    "publishDate": "2026-12-13",
+    "publishTime": "09:00",
+    "readingTime": "6 min read",
+    "featured": false
+  },
+  {
+    "id": "webora-post-03",
+    "slug": "local-seo-checklist-for-clinics-and-coaching-institutes",
+    "title": "Local SEO Checklist for Indian Clinics, Gyms & Coaching Classes",
+    "excerpt": "Want your clinic, academy, or local service to appear when nearby customers search? Follow this step-by-step local SEO checklist.",
+    "category": "SEO & Digital Marketing",
+    "categorySlug": "seo-digital-marketing",
+    "tags": [
+      "SEO & Digital Marketing",
+      "Local SEO",
+      "Google Business"
+    ],
+    "author": "WEBORA Editorial Team",
+    "featuredImage": "images/blog/local-seo-checklist-for-clinics-and-coaching-institutes.svg",
+    "imageAlt": "Local search ranking checklist for city service businesses in India",
+    "publishDate": "2026-12-12",
+    "publishTime": "09:00",
+    "readingTime": "6 min read",
+    "featured": false
+  },
+  {
+    "id": "webora-post-02",
+    "slug": "why-website-speed-matters-for-indian-small-businesses",
+    "title": "Why Website Speed Makes or Breaks Mobile Leads in India",
+    "excerpt": "Every extra second your website takes to load on 4G costs you real customers. Learn what slows sites down and how lean engineering fixes it.",
+    "category": "Website Development",
+    "categorySlug": "website-development",
+    "tags": [
+      "Website Development",
+      "Performance",
+      "Mobile UX"
+    ],
+    "author": "WEBORA Editorial Team",
+    "featuredImage": "images/blog/why-website-speed-matters-for-indian-small-businesses.svg",
+    "imageAlt": "Comparison chart showing faster mobile page speed improving lead conversion",
+    "publishDate": "2026-12-11",
+    "publishTime": "09:00",
+    "readingTime": "5 min read",
+    "featured": false
+  },
+  {
+    "id": "webora-post-01",
+    "slug": "how-to-design-a-service-website-that-gets-calls",
+    "title": "How to Design a Local Service Website That Actually Brings Calls",
+    "excerpt": "Most local business websites look decent yet bring zero calls. Here is the practical page structure that converts mobile visitors into enquiries.",
+    "category": "Website Design",
+    "categorySlug": "website-design",
+    "tags": [
+      "Website Design",
+      "Lead Generation",
+      "Small Business"
+    ],
+    "author": "WEBORA Editorial Team",
+    "featuredImage": "images/blog/how-to-design-a-service-website-that-gets-calls.svg",
+    "imageAlt": "Clean mobile website layout showing clear headline and call button",
+    "publishDate": "2026-12-10",
+    "publishTime": "09:00",
+    "readingTime": "5 min read",
+    "featured": true
+  }
+]

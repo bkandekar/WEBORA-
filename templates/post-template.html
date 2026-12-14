@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{META_TITLE}} | WEBORA</title>
+  <meta name="description" content="{{META_DESCRIPTION}}">
+  <link rel="canonical" href="{{CANONICAL_URL}}">
+  <meta property="og:title" content="{{META_TITLE}} | WEBORA">
+  <meta property="og:description" content="{{META_DESCRIPTION}}">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="{{CANONICAL_URL}}">
+  <meta property="og:image" content="{{OG_IMAGE}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{META_TITLE}} | WEBORA">
+  <meta name="twitter:description" content="{{META_DESCRIPTION}}">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B1426'/%3E%3Crect x='3' y='3' width='26' height='26' rx='5' fill='%23FFC107'/%3E%3Cpath d='M8.5 11L12.5 21.5L16 14L19.5 21.5L23.5 11' fill='none' stroke='%230B1426' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+
+  <script type="application/ld+json">
+  {{BLOG_POSTING_JSONLD}}
+  </script>
+  <script type="application/ld+json">
+  {{BREADCRUMB_JSONLD}}
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="page-hero section-dark">
+      <div class="container" style="max-width: 960px; margin-inline: auto;">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="blog.html">Blog</a>
+          <span aria-hidden="true">/</span>
+          <a href="category-{{CATEGORY_SLUG}}.html">{{CATEGORY}}</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">{{TITLE}}</span>
+        </nav>
+
+        <h1>{{TITLE}}</h1>
+
+        <div class="meta-line article-hero-meta">
+          <span class="article-cat-label">{{CATEGORY}}</span>
+          <span aria-hidden="true">·</span>
+          <span>By {{AUTHOR}}</span>
+          <span aria-hidden="true">·</span>
+          <span>Published {{PUBLISH_DATE}}</span>
+          <span aria-hidden="true">·</span>
+          <span>Updated {{UPDATED_DATE}}</span>
+          <span aria-hidden="true">·</span>
+          <span>{{READING_TIME}}</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white">
+      <div class="container">
+        <div class="article-layout">
+          <div class="article-main">
+            <div class="article-featured-img">
+              {{FEATURED_IMAGE_HTML}}
+            </div>
+
+            <article class="article-content" id="article-body">
+              {{ARTICLE_HTML}}
+            </article>
+
+            <div class="post-cta-box" aria-label="Consultation Call to Action">
+              <div class="post-cta-copy">
+                <span class="section-kicker" style="margin-bottom: 6px;">Free Website Audit &amp; Consultation</span>
+                <h2>Need help turning your website into a steady enquiry channel?</h2>
+                <p>Get a practical review of your site's speed, local SEO, and mobile lead flow with clear pricing from WEBORA.</p>
+              </div>
+              <div class="post-cta-actions">
+                <button type="button" class="btn btn-primary btn-lg" data-open-modal data-service="Free Website Audit" data-cta-label="Post Consultation CTA">
+                  Get Free Consultation
+                </button>
+                <a href="https://wa.me/918329931123" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg" data-config-href="whatsapp" data-track-wa>
+                  Chat on WhatsApp
+                </a>
+              </div>
+            </div>
+
+            <div class="share-row" aria-label="Share this article">
+              <span style="font-weight: 600; font-size: 0.9375rem; margin-right: 6px;">Share article:</span>
+              <a class="share-btn" href="#" target="_blank" rel="noopener noreferrer" data-share="whatsapp">WhatsApp</a>
+              <a class="share-btn" href="#" target="_blank" rel="noopener noreferrer" data-share="linkedin">LinkedIn</a>
+              <a class="share-btn" href="#" target="_blank" rel="noopener noreferrer" data-share="facebook">Facebook</a>
+              <a class="share-btn" href="#" target="_blank" rel="noopener noreferrer" data-share="x">X / Twitter</a>
+            </div>
+
+            <div class="post-nav-grid">
+              {{PREV_NEXT_HTML}}
+            </div>
+          </div>
+
+          <aside class="article-toc-sidebar" id="article-toc-sidebar" aria-label="Table of Contents">
+            <div class="toc-box">
+              <h2 class="toc-title">In this article</h2>
+              <nav class="toc-list" id="article-toc-list" aria-label="On this page"></nav>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    {{RELATED_POSTS_SECTION}}
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

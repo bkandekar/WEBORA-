@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Local SEO Checklist for Indian Clinics, Gyms and Coaching Classes">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1426"/>
+      <stop offset="100%" stop-color="#192D52"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg3)"/>
+  <circle cx="1050" cy="140" r="190" fill="#FFC107" fill-opacity="0.08"/>
+  <rect x="80" y="90" width="275" height="36" rx="6" fill="#FFC107" fill-opacity="0.16" stroke="#FFC107" stroke-opacity="0.4"/>
+  <text x="98" y="114" fill="#FFC107" font-family="Montserrat, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.2">SEO &amp; DIGITAL MARKETING</text>
+  <text x="80" y="195" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-size="44" font-weight="800">Local SEO Checklist</text>
+  <text x="80" y="250" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-size="44" font-weight="800">For City Businesses</text>
+  <text x="80" y="308" fill="#B8C4D9" font-family="Inter, Arial, sans-serif" font-size="22">Rank in Google Maps &amp; local search</text>
+  <text x="80" y="340" fill="#B8C4D9" font-family="Inter, Arial, sans-serif" font-size="22">for clinics, gyms, and institutes.</text>
+
+  <!-- Search Result Card -->
+  <rect x="640" y="105" width="480" height="465" rx="20" fill="#121E36" stroke="#283F69" stroke-width="2"/>
+  <rect x="676" y="140" width="408" height="48" rx="24" fill="#0B1426" stroke="#334E7D"/>
+  <circle cx="708" cy="164" r="9" fill="none" stroke="#FFC107" stroke-width="2.5"/>
+  <path d="M715 171l6 6" stroke="#FFC107" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="734" y="170" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="16">best dental clinic near me</text>
+
+  <!-- #1 Map Pack Highlight -->
+  <rect x="676" y="216" width="408" height="118" rx="14" fill="#182A4A" stroke="#FFC107" stroke-width="2"/>
+  <rect x="696" y="236" width="42" height="24" rx="6" fill="#FFC107"/>
+  <text x="717" y="253" text-anchor="middle" fill="#0B1426" font-family="Montserrat, Arial, sans-serif" font-size="13" font-weight="800">#1</text>
+  <text x="752" y="254" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-size="18" font-weight="700">Your Local Clinic / Brand</text>
+  <text x="696" y="284" fill="#FFC107" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600">4.9 ★ (180+ Google Reviews)</text>
+  <text x="696" y="310" fill="#B8C4D9" font-family="Inter, Arial, sans-serif" font-size="14">Consistent NAP · Service Page · Fast Mobile Site</text>
+
+  <rect x="676" y="352" width="408" height="82" rx="12" fill="#0E192E" stroke="#23375C"/>
+  <rect x="700" y="376" width="220" height="12" rx="4" fill="#64748B"/>
+  <rect x="700" y="400" width="310" height="10" rx="4" fill="#334155"/>
+
+  <rect x="676" y="450" width="408" height="82" rx="12" fill="#0E192E" stroke="#23375C"/>
+  <rect x="700" y="474" width="190" height="12" rx="4" fill="#64748B"/>
+  <rect x="700" y="498" width="280" height="10" rx="4" fill="#334155"/>
+
+  <text x="80" y="595" fill="#FFC107" font-family="Montserrat, Arial, sans-serif" font-size="18" font-weight="800" letter-spacing="1.5">WEBORA INSIGHTS</text>
+</svg>
