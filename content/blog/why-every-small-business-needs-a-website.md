@@ -15,7 +15,7 @@ publishDate: "2026-12-14"
 publishTime: "09:00"
 updatedDate: "2026-12-14"
 readingTime: "7 min read"
-status: "scheduled"
+status: "published"
 featured: false
 
 Running a small business takes time, effort, and patience. Whether you own a retail shop, beauty parlour, restaurant, coaching institute, gym, clinic, or provide services in your local area, you probably spend most of your day looking after customers and managing daily operations.
