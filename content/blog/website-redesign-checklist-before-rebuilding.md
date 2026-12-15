@@ -8,7 +8,7 @@ excerpt: "A fresh coat of paint will not fix broken messaging. Review these 7 ch
 category: "Website Design"
 tags: ["Website Design", "Website Redesign", "SEO"]
 author: "WEBORA Editorial Team"
-featuredImage: "images/blog/website-redesign-checklist-before-rebuilding.svg"
+featuredImage: "images/blog/website-redesign-checklist-before-rebuilding.webp"
 imageAlt: "Agency checklist for planning a zero-downtime website redesign"
 publishDate: "2026-12-15"
 publishTime: "09:00"
