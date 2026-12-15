@@ -8,7 +8,7 @@ excerpt: "Want your clinic, academy, or local service to appear when nearby cust
 category: "SEO & Digital Marketing"
 tags: ["SEO & Digital Marketing", "Local SEO", "Google Business"]
 author: "WEBORA Editorial Team"
-featuredImage: "images/blog/local-seo-checklist-for-clinics-and-coaching-institutes.svg"
+featuredImage: "images/blog/local-seo-checklist-for-clinics-and-coaching-institutes.webp"
 imageAlt: "Local search ranking checklist for city service businesses in India"
 publishDate: "2026-12-12"
 publishTime: "09:00"
