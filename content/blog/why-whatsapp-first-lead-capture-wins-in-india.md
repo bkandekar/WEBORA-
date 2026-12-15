@@ -8,7 +8,7 @@ excerpt: "In India, buyers prefer chatting over waiting for slow email replies. 
 category: "Business Growth"
 tags: ["Business Growth", "WhatsApp", "Conversion"]
 author: "WEBORA Editorial Team"
-featuredImage: "images/blog/why-whatsapp-first-lead-capture-wins-in-india.svg"
+featuredImage: "images/blog/why-whatsapp-first-lead-capture-wins-in-india.webp"
 imageAlt: "Business website showing quick WhatsApp enquiry flow on mobile"
 publishDate: "2026-12-14"
 publishTime: "09:00"
