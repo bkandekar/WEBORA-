@@ -8,7 +8,7 @@ excerpt: "Marketplaces bring initial visibility, but heavy commissions eat profi
 category: "E-commerce Tips"
 tags: ["E-commerce Tips", "D2C India", "UPI Checkout"]
 author: "WEBORA Editorial Team"
-featuredImage: "images/blog/direct-d2c-store-vs-marketplaces-india.svg"
+featuredImage: "images/blog/direct-d2c-store-vs-marketplaces-india.webp"
 imageAlt: "Mobile phone showing clean online store checkout with UPI payment options"
 publishDate: "2026-12-13"
 publishTime: "09:00"
