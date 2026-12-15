@@ -1265,7 +1265,9 @@ const WEBORA_SAMPLE_DATA = {
       grid.innerHTML = items.map((item) => `
         <article class="portfolio-card">
           <div class="portfolio-thumb">
-            <div class="portfolio-visual ${item.visualClass}">
+            ${item.id === "vedacare-dental"
+              ? `<img src="images/portfolio/vedacare-dental.webp" alt="${escapeHtml(item.title)}" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;">`
+              : `<div class="portfolio-visual ${item.visualClass}">
               <div class="pv-chrome">
                 <span>${escapeHtml(item.domain)}</span>
                 <span>${escapeHtml(item.city)}</span>
@@ -1274,7 +1276,8 @@ const WEBORA_SAMPLE_DATA = {
                 <div class="pv-frame-title">${escapeHtml(item.title)}</div>
                 <div class="pv-frame-bar"></div>
               </div>
-            </div>
+            </div>`
+            }
             <div class="portfolio-overlay">
               <span class="overlay-cat">${escapeHtml(item.category)}</span>
               <span class="overlay-metric">${escapeHtml(item.result)}</span>
