@@ -16,7 +16,7 @@ const WEBORA_CONFIG = {
   workingHours: "Mon – Sat, 9:30 AM – 7:00 PM IST",
   siteUrl: "https://webora-digital.github.io/webora",
   ga4Id: "",
-  web3formsAccessKey: "web3formsAccessKey: "f5af794f-7f04-4a60-bcc7-6dcc5390741c", // Paste free Access Key from https://web3forms.com to receive enquiries at kandekarbalu8314@gmail.com
+  web3formsAccessKey: "f5af794f-7f04-4a60-bcc7-6dcc5390741c", // Web3Forms Access Key for kandekarbalu8314@gmail.com
   formEndpoint: "",       // Optional Formspree / custom JSON endpoint URL
   social: {
     facebook: "https://facebook.com/",
