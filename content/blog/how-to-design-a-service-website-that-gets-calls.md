@@ -8,7 +8,7 @@ excerpt: "Most local business websites look decent yet bring zero calls. Here is
 category: "Website Design"
 tags: ["Website Design", "Lead Generation", "Small Business"]
 author: "WEBORA Editorial Team"
-featuredImage: "images/blog/how-to-design-a-service-website-that-gets-calls.svg"
+featuredImage: "images/blog/how-to-design-a-service-website-that-gets-calls.webp"
 imageAlt: "Clean mobile website layout showing clear headline and call button"
 publishDate: "2026-12-10"
 publishTime: "09:00"
