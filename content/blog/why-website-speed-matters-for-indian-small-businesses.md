@@ -8,7 +8,7 @@ excerpt: "Every extra second your website takes to load on 4G costs you real cus
 category: "Website Development"
 tags: ["Website Development", "Performance", "Mobile UX"]
 author: "WEBORA Editorial Team"
-featuredImage: "images/blog/why-website-speed-matters-for-indian-small-businesses.svg"
+featuredImage: "images/blog/why-website-speed-matters-for-indian-small-businesses.webp"
 imageAlt: "Comparison chart showing faster mobile page speed improving lead conversion"
 publishDate: "2026-12-11"
 publishTime: "09:00"
