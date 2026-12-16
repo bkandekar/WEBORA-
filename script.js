@@ -51,7 +51,8 @@ const WEBORA_SAMPLE_DATA = {
       summary: "Mobile-first clinic website with instant WhatsApp slot booking and treatment cost clarity.",
       url: "project-1.html",
       visualClass: "pv-dental",
-      domain: "vedacaredental.in"
+      domain: "vedacaredental.in",
+      image: "images/portfolio/vedacare-dental.webp"
     },
     {
       id: "sahyadri-spice-mart",
@@ -63,7 +64,8 @@ const WEBORA_SAMPLE_DATA = {
       summary: "Fast D2C spice store with UPI checkout, pincode delivery estimator, and WhatsApp order updates.",
       url: "project-2.html",
       visualClass: "pv-spice",
-      domain: "sahyadrispicemart.in"
+      domain: "sahyadrispicemart.in",
+      image: "images/portfolio/sahyadri-spice.webp"
     },
     {
       id: "apex-neet-academy",
@@ -75,7 +77,8 @@ const WEBORA_SAMPLE_DATA = {
       summary: "High-converting campaign landing page built for scholarship test registrations.",
       url: "project-3.html",
       visualClass: "pv-academy",
-      domain: "apexneetacademy.in"
+      domain: "apexneetacademy.in",
+      image: "images/portfolio/apex-academy.webp"
     },
     {
       id: "kaveri-pest-solutions",
@@ -87,7 +90,8 @@ const WEBORA_SAMPLE_DATA = {
       summary: "Complete speed and UX overhaul replacing a slow legacy site with local SEO service pages.",
       url: "project-4.html",
       visualClass: "pv-pest",
-      domain: "kaveripest.in"
+      domain: "kaveripest.in",
+      image: "images/portfolio/kaveri-pest.webp"
     },
     {
       id: "ironpeak-fitness",
@@ -99,7 +103,8 @@ const WEBORA_SAMPLE_DATA = {
       summary: "Conversion-focused gym website featuring trainer schedules, plans, and 1-tap free pass booking.",
       url: "project-5.html",
       visualClass: "pv-fitness",
-      domain: "ironpeakfitness.in"
+      domain: "ironpeakfitness.in",
+      image: "images/portfolio/ironpeak-fitness.webp"
     },
     {
       id: "rasa-kitchen-catering",
@@ -111,7 +116,8 @@ const WEBORA_SAMPLE_DATA = {
       summary: "Custom online ordering and bulk catering estimator saving aggregator commissions.",
       url: "project-6.html",
       visualClass: "pv-kitchen",
-      domain: "rasakitchen.in"
+      domain: "rasakitchen.in",
+      image: "images/portfolio/rasa-kitchen.webp"
     }
   ],
   caseStudies: [
@@ -1265,8 +1271,8 @@ const WEBORA_SAMPLE_DATA = {
       grid.innerHTML = items.map((item) => `
         <article class="portfolio-card">
           <div class="portfolio-thumb">
-            ${item.id === "vedacare-dental"
-              ? `<img src="images/portfolio/vedacare-dental.webp" alt="${escapeHtml(item.title)}" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;">`
+            ${item.image
+              ? `<img src="${item.image}" alt="${escapeHtml(item.title)}" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;">`
               : `<div class="portfolio-visual ${item.visualClass}">
               <div class="pv-chrome">
                 <span>${escapeHtml(item.domain)}</span>
