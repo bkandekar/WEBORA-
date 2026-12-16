@@ -14,7 +14,7 @@ publishDate: "2026-12-17"
 publishTime: "07:00"
 updatedDate: "2026-12-17"
 readingTime: "8 min read"
-status: "schedulef"
+status: "scheduled"
 featured: false
 ---
 
