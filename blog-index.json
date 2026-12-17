@@ -1,5 +1,47 @@
 [
   {
+    "id": "webora-post-11",
+    "slug": "google-business-profile-vs-business-website-local-business",
+    "title": "Google Business Profile vs Business Website: What Does Your Local Business Need?",
+    "excerpt": "Compare Google Business Profile and a business website to understand how each helps Indian local businesses improve visibility, build trust and attract enquiries.",
+    "category": "SEO & Digital Marketing",
+    "categorySlug": "seo-digital-marketing",
+    "tags": [
+      "Google Business Profile",
+      "Business Website",
+      "Local SEO",
+      "Small Business Marketing",
+      "Website Design"
+    ],
+    "author": "WEBORA Editorial Team",
+    "featuredImage": "images/blog/google-business-profile-vs-business-website-local-business.webp",
+    "imageAlt": "Local business owner comparing a Google Business Profile listing with a professional business website on a laptop",
+    "publishDate": "2026-12-16",
+    "publishTime": "09:00",
+    "readingTime": "8 min read",
+    "featured": false
+  },
+  {
+    "id": "webora-post-07",
+    "slug": "landing-page-mistakes-that-waste-ad-budget",
+    "title": "5 Landing Page Mistakes That Quietly Waste Your Ad Budget",
+    "excerpt": "Paid clicks are getting more expensive every month. Here are five avoidable landing page errors that kill ad conversions—and how to fix them.",
+    "category": "SEO & Digital Marketing",
+    "categorySlug": "seo-digital-marketing",
+    "tags": [
+      "SEO & Digital Marketing",
+      "Landing Pages",
+      "Paid Ads"
+    ],
+    "author": "WEBORA Editorial Team",
+    "featuredImage": "images/blog/landing-page-mistakes-that-waste-ad-budget.svg",
+    "imageAlt": "Before and after comparison of an ad landing page layout",
+    "publishDate": "2026-12-16",
+    "publishTime": "09:00",
+    "readingTime": "5 min read",
+    "featured": false
+  },
+  {
     "id": "webora-post-17",
     "slug": "how-much-does-a-business-website-cost-in-india-2026",
     "title": "How Much Does a Business Website Cost in India? A Complete Pricing Guide for 2026",
@@ -33,11 +75,33 @@
       "SEO"
     ],
     "author": "WEBORA Editorial Team",
-    "featuredImage": "images/blog/website-redesign-checklist-before-rebuilding.svg",
+    "featuredImage": "images/blog/website-redesign-checklist-before-rebuilding.webp",
     "imageAlt": "Agency checklist for planning a zero-downtime website redesign",
     "publishDate": "2026-12-15",
     "publishTime": "09:00",
     "readingTime": "5 min read",
+    "featured": false
+  },
+  {
+    "id": "webora-post-10",
+    "slug": "how-much-does-a-business-website-cost-in-india-2026-pricing-guide",
+    "title": "How Much Does a Business Website Cost in India? A Complete Pricing Guide for 2026",
+    "excerpt": "Website prices in India vary widely. Learn what drives the cost, what is usually included, and how to choose the right budget for your local business.",
+    "category": "Website Design",
+    "categorySlug": "website-design",
+    "tags": [
+      "Website Cost India",
+      "Business Website Pricing",
+      "Small Business Website",
+      "Website Design",
+      "Local Business Website"
+    ],
+    "author": "WEBORA Editorial Team",
+    "featuredImage": "images/blog/how-much-does-a-business-website-cost-in-india-2026-pricing-guide.webp",
+    "imageAlt": "Indian small business owner reviewing website pricing options on a laptop with a notebook and calculator",
+    "publishDate": "2026-12-15",
+    "publishTime": "00:00",
+    "readingTime": "9 min read",
     "featured": false
   },
   {
@@ -94,7 +158,7 @@
       "Conversion"
     ],
     "author": "WEBORA Editorial Team",
-    "featuredImage": "images/blog/why-whatsapp-first-lead-capture-wins-in-india.svg",
+    "featuredImage": "images/blog/why-whatsapp-first-lead-capture-wins-in-india.webp",
     "imageAlt": "Business website showing quick WhatsApp enquiry flow on mobile",
     "publishDate": "2026-12-14",
     "publishTime": "09:00",
@@ -114,7 +178,7 @@
       "UPI Checkout"
     ],
     "author": "WEBORA Editorial Team",
-    "featuredImage": "images/blog/direct-d2c-store-vs-marketplaces-india.svg",
+    "featuredImage": "images/blog/direct-d2c-store-vs-marketplaces-india.webp",
     "imageAlt": "Mobile phone showing clean online store checkout with UPI payment options",
     "publishDate": "2026-12-13",
     "publishTime": "09:00",
@@ -134,7 +198,7 @@
       "Google Business"
     ],
     "author": "WEBORA Editorial Team",
-    "featuredImage": "images/blog/local-seo-checklist-for-clinics-and-coaching-institutes.svg",
+    "featuredImage": "images/blog/local-seo-checklist-for-clinics-and-coaching-institutes.webp",
     "imageAlt": "Local search ranking checklist for city service businesses in India",
     "publishDate": "2026-12-12",
     "publishTime": "09:00",
@@ -154,7 +218,7 @@
       "Mobile UX"
     ],
     "author": "WEBORA Editorial Team",
-    "featuredImage": "images/blog/why-website-speed-matters-for-indian-small-businesses.svg",
+    "featuredImage": "images/blog/why-website-speed-matters-for-indian-small-businesses.webp",
     "imageAlt": "Comparison chart showing faster mobile page speed improving lead conversion",
     "publishDate": "2026-12-11",
     "publishTime": "09:00",
@@ -174,7 +238,7 @@
       "Small Business"
     ],
     "author": "WEBORA Editorial Team",
-    "featuredImage": "images/blog/how-to-design-a-service-website-that-gets-calls.svg",
+    "featuredImage": "images/blog/how-to-design-a-service-website-that-gets-calls.webp",
     "imageAlt": "Clean mobile website layout showing clear headline and call button",
     "publishDate": "2026-12-10",
     "publishTime": "09:00",

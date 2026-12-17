@@ -14,7 +14,7 @@ const WEBORA_CONFIG = {
   city: "Kolhapur, Maharashtra, India",
   serviceAreas: "Kolhapur, Pune, Mumbai, Sangli, Satara & Pan-India",
   workingHours: "Mon – Sat, 9:30 AM – 7:00 PM IST",
-  siteUrl: "  siteUrl: "https://bkandekar.github.io/WEBORA-",
+  siteUrl: "https://bkandekar.github.io/WEBORA-",
   ga4Id: "",
   web3formsAccessKey: "f5af794f-7f04-4a60-bcc7-6dcc5390741c", // Web3Forms Access Key for kandekarbalu8314@gmail.com
   formEndpoint: "",       // Optional Formspree / custom JSON endpoint URL
