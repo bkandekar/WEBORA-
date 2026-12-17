@@ -1,6 +1,28 @@
 [
   {
-    "id": "webora-post-11",
+    "id": "webora-post-19",
+    "slug": "essential-website-features-indian-small-business",
+    "title": "10 Essential Website Features Every Indian Small Business Should Have",
+    "excerpt": "From mobile-friendly design to WhatsApp enquiries, discover the website features that help Indian small businesses build trust and connect with more customers.",
+    "category": "Website Design",
+    "categorySlug": "website-design",
+    "tags": [
+      "Small Business Websites",
+      "Website Features",
+      "Indian Local Businesses",
+      "Website Design",
+      "WhatsApp Integration"
+    ],
+    "author": "WEBORA Editorial Team",
+    "featuredImage": "images/blog/essential-website-features-indian-small-business.webp",
+    "imageAlt": "Modern small business website displayed on a smartphone and laptop with contact details, services and WhatsApp enquiry options",
+    "publishDate": "2026-12-17",
+    "publishTime": "00:00",
+    "readingTime": "8 min read",
+    "featured": false
+  },
+  {
+    "id": "webora-post-18",
     "slug": "google-business-profile-vs-business-website-local-business",
     "title": "Google Business Profile vs Business Website: What Does Your Local Business Need?",
     "excerpt": "Compare Google Business Profile and a business website to understand how each helps Indian local businesses improve visibility, build trust and attract enquiries.",

@@ -25,6 +25,20 @@ export default defineConfig(() => {
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
             fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
           }
+          if (fs.existsSync(distDir)) {
+            const imagesSrc = path.resolve(__dirname, 'images');
+            if (fs.existsSync(imagesSrc)) {
+              fs.cpSync(imagesSrc, path.resolve(distDir, 'images'), {recursive: true, force: true});
+            }
+            for (const file of fs.readdirSync(__dirname)) {
+              if (
+                (file.endsWith('.html') && file !== 'index.html') ||
+                ['script.js', 'style.css', 'blog-index.json', 'robots.txt'].includes(file)
+              ) {
+                fs.copyFileSync(path.resolve(__dirname, file), path.resolve(distDir, file));
+              }
+            }
+          }
         },
       },
     ],
