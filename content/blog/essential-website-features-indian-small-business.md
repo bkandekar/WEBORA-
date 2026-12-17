@@ -1,6 +1,6 @@
 ---
 id: webora-post-19
-slug: essential-website-features-indian-small-business.md
+slug: essential-website-features-indian-small-business
 title: "10 Essential Website Features Every Indian Small Business Should Have"
 metaTitle: "10 Essential Website Features for Small Business | WEBORA"
 metaDescription: "Discover 10 essential website features every Indian small business needs to build trust, attract local customers and generate enquiries."
@@ -11,7 +11,7 @@ author: "WEBORA Editorial Team"
 featuredImage: "images/blog/essential-website-features-indian-small-business.webp"
 imageAlt: "Modern small business website displayed on a smartphone and laptop with contact details, services and WhatsApp enquiry options"
 publishDate: "2026-12-17"
-publishTime: "07:00"
+publishTime: "00:00"
 updatedDate: "2026-12-17"
 readingTime: "8 min read"
 status: "scheduled"
