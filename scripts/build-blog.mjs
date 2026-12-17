@@ -293,8 +293,10 @@ function validateAndLoadArticles() {
   if (!fs.existsSync(CONTENT_DIR)) {
     return [];
   }
-
   const files = fs.readdirSync(CONTENT_DIR).filter((f) => f.endsWith(".md")).sort();
+  fs.readdirSync(CONTENT_DIR)
+    .filter((f) => !f.endsWith(".md"))
+    .forEach((f) => console.log(`::warning title=File ignored::content/blog/${f} does not end with .md and was ignored.`));
   const seenIds = new Set();
   const seenSlugs = new Set();
   const errors = [];
@@ -311,6 +313,10 @@ function validateAndLoadArticles() {
     }
 
     const { data, body } = parsed;
+    const errorsBefore = errors.length;
+    if (typeof data.slug === "string") {
+      data.slug = data.slug.trim().replace(/\.(md|html)$/i, "");
+    }
 
     for (const field of REQUIRED_FIELDS) {
       if (data[field] === undefined || data[field] === "") {
@@ -368,6 +374,8 @@ function validateAndLoadArticles() {
       }
     }
 
+    if (errors.length > errorsBefore) continue; // skip only this broken post
+
     articles.push({
       id: data.id,
       slug: data.slug,
@@ -392,8 +400,8 @@ function validateAndLoadArticles() {
   }
 
   if (errors.length > 0) {
-    console.error("Blog validation failed:\n" + errors.map((e) => " - " + e).join("\n"));
-    process.exit(1);
+    console.error("Blog validation problems (these posts were SKIPPED, others still build):\n" + errors.map((e) => " - " + e).join("\n"));
+    for (const e of errors) console.log(`::error title=Blog post skipped::${e}`);
   }
 
   return articles;
@@ -472,6 +480,10 @@ function build() {
     .sort((a, b) => `${b.publishDate} ${b.publishTime}`.localeCompare(`${a.publishDate} ${a.publishTime}`));
 
   console.log(`Validated ${allArticles.length} articles. Publishing ${publishedPosts.length} articles.`);
+  publishedPosts.forEach((p) => console.log(`Published: ${p.slug}`));
+  allArticles
+    .filter((a) => (a.status === "scheduled" || a.status === "published") && `${a.publishDate} ${a.publishTime}` > nowIst)
+    .forEach((a) => console.log(`Scheduled (not yet due): ${a.slug} -> ${a.publishDate} ${a.publishTime} IST`));
 
   // Clean & prepare dist/
   fs.rmSync(DIST_DIR, { recursive: true, force: true });
