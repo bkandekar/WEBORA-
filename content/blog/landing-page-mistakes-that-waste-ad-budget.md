@@ -8,7 +8,7 @@ excerpt: "Paid clicks are getting more expensive every month. Here are five avoi
 category: "SEO & Digital Marketing"
 tags: ["SEO & Digital Marketing", "Landing Pages", "Paid Ads"]
 author: "WEBORA Editorial Team"
-featuredImage: "images/blog/landing-page-mistakes-that-waste-ad-budget.svg"
+featuredImage: "images/blog/landing-page-mistakes-that-waste-ad-budget.webp"
 imageAlt: "Before and after comparison of an ad landing page layout"
 publishDate: "2026-12-16"
 publishTime: "09:00"
