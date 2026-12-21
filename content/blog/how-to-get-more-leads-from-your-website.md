@@ -1,5 +1,5 @@
 ---
-id: "10"
+id: "18"
 slug: "how-to-get-more-leads-from-your-website"
 title: "How Local Businesses Can Get More Enquiries From Their Website"
 metaTitle: "How to Get More Enquiries From Your Website | WEBORA"
